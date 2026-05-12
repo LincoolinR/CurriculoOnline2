@@ -1,0 +1,131 @@
+
+    /* Reset básico para remover margens e paddings padrões do navegador */
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    /* Estilo geral do corpo da página */
+    body{
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        color: #333;
+        padding: 30px;
+        transition: 0.4s; /* suaviza troca de tema */
+    }
+
+    /* Tema escuro ativado via JavaScript */
+    body.dark{
+        background: #121212;
+        color: white;
+    }
+
+    /* Container principal do currículo */
+    .curriculo{
+        max-width: 850px;
+        margin: auto;
+        background: white;
+        padding: 35px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        transition: 0.4s;
+    }
+
+    /* Ajuste do fundo no modo escuro */
+    body.dark .curriculo{
+        background: #1e1e1e;
+    }
+
+    /* =========================
+       TÍTULO PRINCIPAL
+       ========================= */
+    .titulo-principal{
+        text-align: center;
+        font-size: 52px;
+        color: #0d47a1;
+        font-weight: bold;
+        text-transform: uppercase;
+        letter-spacing: 4px;
+        margin-bottom: 35px;
+        padding: 20px;
+        border-bottom: 4px solid #0d47a1;
+        text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+    }
+
+    /* Estilo dos títulos das seções */
+    h3{
+        background: #0d47a1;
+        color: white;
+        padding: 12px;
+        border-radius: 6px;
+        margin-bottom: 15px;
+    }
+
+    /* Blocos de conteúdo (sobre mim, formação, etc.) */
+    .bloco{
+        background: #eef3ff;
+        padding: 20px;
+        border-left: 5px solid #0d47a1;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        transition: 0.4s;
+    }
+
+    /* Ajuste dos blocos no modo escuro */
+    body.dark .bloco{
+        background: #2b2b2b;
+    }
+
+    /* Texto padrão */
+    p, span, li{
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    /* Lista com recuo */
+    ul{
+        margin-left: 20px;
+    }
+
+    /* Tabela do formulário de contato */
+    table{
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    /* Células da tabela */
+    th, td{
+        padding: 10px;
+        text-align: left;
+    }
+
+    /* Campos de entrada do formulário */
+    input, textarea{
+        width: 100%;
+        padding: 10px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+    }
+
+    /* Botões gerais */
+    button{
+        background: #0d47a1;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    /* Efeito ao passar o mouse no botão */
+    button:hover{
+        background: #1565c0;
+    }
+
+    /* Botão de alternar tema */
+    .tema-btn{
+        margin-bottom: 20px;
+    }
